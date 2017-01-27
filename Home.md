@@ -20,21 +20,21 @@ The league management system has a relatively straight-forward mission. Neverthe
 purpose of providing a high-level overview of the app's functions.
 
  - **Player Management**
-    - Account creation
-    - public profile management
-    - GRank Surveys - This is the league's custom attempt to classify player talent/skill
+  - Account creation
+  - public profile management
+  - GRank Surveys - This is the league's custom attempt to classify player talent/skill
  - **League Management**
-    - Creation and configuration
-    - Registration and Payment
-    - Draft List Generation
-    - Draft Result Import
-    - Complimentary Registrations
-    - Cores and Pairs
-  - **Games**
-    - Schedule Import
-    - Game Score Reporting
-    - Game Spirit Score Reporting
-    - Rain-out Notifications
-    - Field Locations
+  - Creation and configuration
+  - Registration and Payment
+  - Draft List Generation
+  - Draft Result Import
+  - Complimentary Registrations
+  - Cores and Pairs
+ - **Games**
+  - Schedule Import
+  - Game Score Reporting
+  - Game Spirit Score Reporting
+  - Rain-out Notifications
+  - Field Locations
 
 
